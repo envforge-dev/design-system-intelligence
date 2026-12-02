@@ -1,0 +1,4 @@
+# Third-party attribution
+Selected DESIGN.md analyses from [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), commit fcc70284932276d085f01ef9f83edde90b1258cb. Copyright (c) 2026 VoltAgent; MIT licence preserved verbatim in vendor/awesome-design-md/LICENSE. Exact source paths and blob hashes in library/catalog.json. Ten local snapshots and 74 link-only entries. No brand fonts, photos, logos, scripts or other assets imported. The root MIT licence covers upstream material subject to its terms, not rights to underlying third-party brands or assets. Full file-level legal review remains pending.
+
+Original DSI implementation is separate. No root licence selected by the owner; no permission to redistribute original code is granted here. Choose an appropriate licence before releasing as open source.

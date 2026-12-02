@@ -1,0 +1,595 @@
+{
+  "repository": "VoltAgent/awesome-design-md",
+  "commit": "fcc70284932276d085f01ef9f83edde90b1258cb",
+  "license": "MIT",
+  "entries": [
+    {
+      "id": "1win",
+      "sourcePath": "design-md/1win/DESIGN.md",
+      "blob": "ba28da8ae0f39c358befc9d4d91f077c2672466d",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/1win/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "airbnb",
+      "sourcePath": "design-md/airbnb/DESIGN.md",
+      "blob": "088254920b745ed12c9ad14429f3cd96128ab9b2",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/airbnb/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/airbnb/DESIGN.md"
+    },
+    {
+      "id": "airtable",
+      "sourcePath": "design-md/airtable/DESIGN.md",
+      "blob": "d885f4984c2ca5c2840a62e2d828167957c02385",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/airtable/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "aljazeera",
+      "sourcePath": "design-md/aljazeera/DESIGN.md",
+      "blob": "339e75bd715247700180cc6636c3f97027036ca1",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/aljazeera/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "apple",
+      "sourcePath": "design-md/apple/DESIGN.md",
+      "blob": "0d37e1e5f6b621ccbdc666f6d9c82f2ada26208b",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/apple/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/apple/DESIGN.md"
+    },
+    {
+      "id": "binance",
+      "sourcePath": "design-md/binance/DESIGN.md",
+      "blob": "27ec482198f450621b747a007e3135656b95f70e",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/binance/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "bmw-m",
+      "sourcePath": "design-md/bmw-m/DESIGN.md",
+      "blob": "fb1cd84a66900406038017902fb42a0e3e67122d",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/bmw-m/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "bmw",
+      "sourcePath": "design-md/bmw/DESIGN.md",
+      "blob": "8cb0be59fa1d2e839d5eddec3a4876f326f176bc",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/bmw/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "bugatti",
+      "sourcePath": "design-md/bugatti/DESIGN.md",
+      "blob": "c6067fed091f2edfc787fe52aa8f61bd7c2a672f",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/bugatti/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "cal",
+      "sourcePath": "design-md/cal/DESIGN.md",
+      "blob": "1f8525c5bb7510000a1a986ae7be4c413054adb3",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/cal/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "claude",
+      "sourcePath": "design-md/claude/DESIGN.md",
+      "blob": "f92dc464d9bfdb6c6306f45a9ce406c6fca17432",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/claude/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "clay",
+      "sourcePath": "design-md/clay/DESIGN.md",
+      "blob": "4934340cffe12633bc7dd7800fb19237c8768c3f",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/clay/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "clickhouse",
+      "sourcePath": "design-md/clickhouse/DESIGN.md",
+      "blob": "f9b61f0a2be93c3e0b396a9a1b4ae1df02791cf9",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/clickhouse/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "cohere",
+      "sourcePath": "design-md/cohere/DESIGN.md",
+      "blob": "cc8bdf0482e7609c93a35d9b4526293d575dde8d",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/cohere/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "coinbase",
+      "sourcePath": "design-md/coinbase/DESIGN.md",
+      "blob": "02bd7262fcca3db250d109a69a641ce677a7d784",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/coinbase/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "composio",
+      "sourcePath": "design-md/composio/DESIGN.md",
+      "blob": "fe8d23a93af8c927b49c2bf7e4c05e9378c33a4c",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/composio/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "cursor",
+      "sourcePath": "design-md/cursor/DESIGN.md",
+      "blob": "f457973ed6dfb504a2b42a02845734f52bc399a8",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/cursor/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "dell-1996",
+      "sourcePath": "design-md/dell-1996/DESIGN.md",
+      "blob": "09285a8a2fcb13c2e452a01164682e84f6fafcba",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/dell-1996/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "dji",
+      "sourcePath": "design-md/dji/DESIGN.md",
+      "blob": "8d0826603e57570579d0d95a367999667171dbc2",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/dji/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "elevenlabs",
+      "sourcePath": "design-md/elevenlabs/DESIGN.md",
+      "blob": "4d13eb977b5fb8f596b69a1ecc8f6de42c1a54a9",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/elevenlabs/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "expo",
+      "sourcePath": "design-md/expo/DESIGN.md",
+      "blob": "7d25b5dc1d502f008e7f61f55dbd644082c07b6d",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/expo/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "ferrari",
+      "sourcePath": "design-md/ferrari/DESIGN.md",
+      "blob": "3c6b43ab529cbddae51f09a2a659d123baf4a1f0",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/ferrari/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "figma",
+      "sourcePath": "design-md/figma/DESIGN.md",
+      "blob": "75e79fea9aadc35d4c9a0c75db631be927525f08",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/figma/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "framer",
+      "sourcePath": "design-md/framer/DESIGN.md",
+      "blob": "8351555233ee9379c47bfb57c557e64f0b6c7488",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/framer/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "hashicorp",
+      "sourcePath": "design-md/hashicorp/DESIGN.md",
+      "blob": "4c27877aad49803d04596d90fd7e42a9e05030cd",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/hashicorp/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "hp",
+      "sourcePath": "design-md/hp/DESIGN.md",
+      "blob": "fa0167583bb3df459128257a26c1794827196de6",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/hp/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "ibm",
+      "sourcePath": "design-md/ibm/DESIGN.md",
+      "blob": "dbef1c5b20357a8953e6832e5d383a866a66f11a",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/ibm/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/ibm/DESIGN.md"
+    },
+    {
+      "id": "intercom",
+      "sourcePath": "design-md/intercom/DESIGN.md",
+      "blob": "dd01090d095d79cfec81100e3040678e2047531b",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/intercom/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "jobright",
+      "sourcePath": "design-md/jobright/DESIGN.md",
+      "blob": "5fe28eb5e68e717071c26502b7fd1fd9490c3899",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/jobright/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "kraken",
+      "sourcePath": "design-md/kraken/DESIGN.md",
+      "blob": "972e541fcc56784ce6a69558652a47338adfafb7",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/kraken/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "lamborghini",
+      "sourcePath": "design-md/lamborghini/DESIGN.md",
+      "blob": "aa9b12f1bac4c041525d704d00e5abb059cdd8dd",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/lamborghini/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "linear.app",
+      "sourcePath": "design-md/linear.app/DESIGN.md",
+      "blob": "88bcd11faa4f050982c7e84ca70bdf43d660ed6a",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/linear.app/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "lovable",
+      "sourcePath": "design-md/lovable/DESIGN.md",
+      "blob": "5a2821c9c503e8e78c99609a44da7cb41b5bba53",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/lovable/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "mastercard",
+      "sourcePath": "design-md/mastercard/DESIGN.md",
+      "blob": "8087e66a902ea478f73cf9902a258a639b3311a2",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/mastercard/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "mercury",
+      "sourcePath": "design-md/mercury/DESIGN.md",
+      "blob": "4e0c448f6594ab7a68dbff82ab360b66dfba96c9",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/mercury/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "meta",
+      "sourcePath": "design-md/meta/DESIGN.md",
+      "blob": "61be6ca195040b5dab098c4aefaae6adedbee7e4",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/meta/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "minimax",
+      "sourcePath": "design-md/minimax/DESIGN.md",
+      "blob": "6f5a190cdcad424975a60944743e9a0f5f3adf2f",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/minimax/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "mintlify",
+      "sourcePath": "design-md/mintlify/DESIGN.md",
+      "blob": "dbe946bcb53adba92dbc75b995497c18189b6f41",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/mintlify/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/mintlify/DESIGN.md"
+    },
+    {
+      "id": "miro",
+      "sourcePath": "design-md/miro/DESIGN.md",
+      "blob": "98fd9a4423e4d58de0d4395f897c059d10e52740",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/miro/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "mistral.ai",
+      "sourcePath": "design-md/mistral.ai/DESIGN.md",
+      "blob": "76a451b97a263d1061f97f84d52a2c99ff6dc9b4",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/mistral.ai/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "mongodb",
+      "sourcePath": "design-md/mongodb/DESIGN.md",
+      "blob": "609b0478a8f5dc05ee012bf8118179c63661816a",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/mongodb/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "mydealz",
+      "sourcePath": "design-md/mydealz/DESIGN.md",
+      "blob": "7bb89de157560f80081e50435f58c295bfe56418",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/mydealz/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "nerdwallet",
+      "sourcePath": "design-md/nerdwallet/DESIGN.md",
+      "blob": "7378bc70b880786f83104606cd6ddaf673bb8c91",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/nerdwallet/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "nike",
+      "sourcePath": "design-md/nike/DESIGN.md",
+      "blob": "c82517b67c20b9f1b8b189615c934899f28cd1f8",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/nike/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/nike/DESIGN.md"
+    },
+    {
+      "id": "nintendo-2001",
+      "sourcePath": "design-md/nintendo-2001/DESIGN.md",
+      "blob": "3dbe9e8707e3c36b6643e0e23e16fa2c5b309cc3",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/nintendo-2001/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "notion",
+      "sourcePath": "design-md/notion/DESIGN.md",
+      "blob": "7d306bd2713d24a35967310102d43e3585f0536a",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/notion/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/notion/DESIGN.md"
+    },
+    {
+      "id": "nvidia",
+      "sourcePath": "design-md/nvidia/DESIGN.md",
+      "blob": "318bbc3a204e2ea88b4c46d0791319f37f55d74a",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/nvidia/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "ollama",
+      "sourcePath": "design-md/ollama/DESIGN.md",
+      "blob": "c913335d19f76d53e26a46fccb8eb998517b60ed",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/ollama/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "opencode.ai",
+      "sourcePath": "design-md/opencode.ai/DESIGN.md",
+      "blob": "47c1c5443f3c61c682c1908334047a4c8c2a3de2",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/opencode.ai/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "oracle",
+      "sourcePath": "design-md/oracle/DESIGN.md",
+      "blob": "33a8808f8a11b89f32115dee18b224b55bf510b2",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/oracle/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/oracle/DESIGN.md"
+    },
+    {
+      "id": "oura",
+      "sourcePath": "design-md/oura/DESIGN.md",
+      "blob": "73fddfabb4fe87d6d180a24f6a794b1fc743b568",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/oura/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "pinterest",
+      "sourcePath": "design-md/pinterest/DESIGN.md",
+      "blob": "0c8e3f1f300381182340d757dc74f6466ce9f581",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/pinterest/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "playstation",
+      "sourcePath": "design-md/playstation/DESIGN.md",
+      "blob": "247ec9c13a37f137cfe606496211094a6b37f1ae",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/playstation/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "posthog",
+      "sourcePath": "design-md/posthog/DESIGN.md",
+      "blob": "4aac00897402ce1a79bfd209b79c9a0de078e485",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/posthog/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "raycast",
+      "sourcePath": "design-md/raycast/DESIGN.md",
+      "blob": "fa7a74cf19918d7acfada8282a02619c8ff80829",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/raycast/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "renault",
+      "sourcePath": "design-md/renault/DESIGN.md",
+      "blob": "19f105b1197f739da3c247235572aff7c3cab073",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/renault/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "replicate",
+      "sourcePath": "design-md/replicate/DESIGN.md",
+      "blob": "affcf387b4763916e70b07bcaead8e4ad01719ef",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/replicate/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "resend",
+      "sourcePath": "design-md/resend/DESIGN.md",
+      "blob": "de2feada60fb5a6c9c70cd218e9c74e1d5affea5",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/resend/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "revolut",
+      "sourcePath": "design-md/revolut/DESIGN.md",
+      "blob": "23b014f45600f1d852dc1c8bbca5c144255ddde4",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/revolut/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "runwayml",
+      "sourcePath": "design-md/runwayml/DESIGN.md",
+      "blob": "7802bcb217b369fc5bd12fb1f6be35f24eadc871",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/runwayml/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "sanity",
+      "sourcePath": "design-md/sanity/DESIGN.md",
+      "blob": "b38ba199d162acfecd2d16178828a21fea3c6583",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/sanity/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "sap",
+      "sourcePath": "design-md/sap/DESIGN.md",
+      "blob": "551aaa764072663769b57f027797a318ae0694cb",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/sap/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/sap/DESIGN.md"
+    },
+    {
+      "id": "sentry",
+      "sourcePath": "design-md/sentry/DESIGN.md",
+      "blob": "8fb6eb8a48882679216860bb8a01879d7036bffe",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/sentry/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "shopify",
+      "sourcePath": "design-md/shopify/DESIGN.md",
+      "blob": "17f043981f6577a174237b219b9f6f2688139180",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/shopify/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/shopify/DESIGN.md"
+    },
+    {
+      "id": "slack",
+      "sourcePath": "design-md/slack/DESIGN.md",
+      "blob": "51f1850cbdd79baf8103cf9714be318becbaf11a",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/slack/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "spacex",
+      "sourcePath": "design-md/spacex/DESIGN.md",
+      "blob": "afdcba91076dde643b20c596a6fd790a180a3f1d",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/spacex/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "spotify",
+      "sourcePath": "design-md/spotify/DESIGN.md",
+      "blob": "66bb4af6cbde6b631792de8712f2dd92a06e076e",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/spotify/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "starbucks",
+      "sourcePath": "design-md/starbucks/DESIGN.md",
+      "blob": "dcc5b5b9d57c84369a44dc2b19d3bc98ae329ad5",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/starbucks/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "stripe",
+      "sourcePath": "design-md/stripe/DESIGN.md",
+      "blob": "589bd23baeb1344444f087043c060afd6239371f",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/stripe/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "supabase",
+      "sourcePath": "design-md/supabase/DESIGN.md",
+      "blob": "ef9f0a27f61aeff93f3a2fbe5430f3d33e37b4c1",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/supabase/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "superhuman",
+      "sourcePath": "design-md/superhuman/DESIGN.md",
+      "blob": "0d4433aaa8d59fbd97d01721d95392fb02d1ca82",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/superhuman/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "tesla",
+      "sourcePath": "design-md/tesla/DESIGN.md",
+      "blob": "6e8e8b63e49d4a2b2759f504b3f49e2905d3255e",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/tesla/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "theverge",
+      "sourcePath": "design-md/theverge/DESIGN.md",
+      "blob": "545551c00fe92f89507287e3ec89c2b5c49c4015",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/theverge/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "together.ai",
+      "sourcePath": "design-md/together.ai/DESIGN.md",
+      "blob": "33d8b717bcdad344f7f7a804128c748a1d1374e0",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/together.ai/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "uber",
+      "sourcePath": "design-md/uber/DESIGN.md",
+      "blob": "212aa14e4b0fe9612557098d7cee81d2b48bfd67",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/uber/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "vercel",
+      "sourcePath": "design-md/vercel/DESIGN.md",
+      "blob": "987140b5394c2a4ada4ef324f2d19ef66caf4338",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/vercel/DESIGN.md",
+      "local": "vendor/awesome-design-md/design-md/vercel/DESIGN.md"
+    },
+    {
+      "id": "vodafone",
+      "sourcePath": "design-md/vodafone/DESIGN.md",
+      "blob": "f64dbd3297a9b6a97e8f8aa5fb69874ff23e9bd0",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/vodafone/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "voltagent",
+      "sourcePath": "design-md/voltagent/DESIGN.md",
+      "blob": "7d08c78cd976f99697ba30d33eb8fd5aa089fed0",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/voltagent/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "warp",
+      "sourcePath": "design-md/warp/DESIGN.md",
+      "blob": "e32923ec08b746463d033342a33252b866f35319",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/warp/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "webflow",
+      "sourcePath": "design-md/webflow/DESIGN.md",
+      "blob": "d42e91702260443e7771dd3ad86badecc68ba487",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/webflow/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "wired",
+      "sourcePath": "design-md/wired/DESIGN.md",
+      "blob": "913d4399fafc6c3b9d681fbeeb44dfeee444d405",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/wired/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "wise",
+      "sourcePath": "design-md/wise/DESIGN.md",
+      "blob": "79b01b7a6311bb9fdfc0b013b8b3020e72e3eb6f",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/wise/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "x.ai",
+      "sourcePath": "design-md/x.ai/DESIGN.md",
+      "blob": "5e0eb5ef304728e3f402e2519c18d5d8fd4c1d8c",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/x.ai/DESIGN.md",
+      "local": null
+    },
+    {
+      "id": "zapier",
+      "sourcePath": "design-md/zapier/DESIGN.md",
+      "blob": "7a2b82bfec8bad3efa49200762879f497d224054",
+      "url": "https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/design-md/zapier/DESIGN.md",
+      "local": null
+    }
+  ]
+}

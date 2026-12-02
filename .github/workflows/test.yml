@@ -1,0 +1,21 @@
+name: Core tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: ['20', '22']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node --test tests/*.test.mjs
+      - run: node dsi.mjs generate examples/brief.json /tmp/dsi-system.json
+      - run: node dsi.mjs validate /tmp/dsi-system.json
+      - run: node dsi.mjs design-md /tmp/dsi-system.json /tmp/DESIGN.md
+      - run: node dsi.mjs css /tmp/dsi-system.json /tmp/tokens.css
+      - run: node dsi.mjs compare /tmp/dsi-system.json /tmp/dsi-system.json
